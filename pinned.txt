@@ -6,3 +6,4 @@ travel/new_orleans_trip_plan.html | New Orleans trip plan
 travel/new_orleans_shopping_souvenirs.html | New Orleans shopping & souvenirs
 study/aws_dea_udemy_tracker.html | AWS DEA-C01 Udemy tracker
 study/aws_dea_course_tracker.html | AWS DEA-C01 course tracker (v1)
+mix/rutina_huberman.html | Ritual · Rutina Huberman
